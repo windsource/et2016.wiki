@@ -1,0 +1,6 @@
+# Todo
+
+ - Essen für Montag updaten
+ - Link für Teilnahmebedingungen aktualisieren
+ - Konto aktualisieren
+ - Datum des letzten Zahlungseingangs aktualisieren
