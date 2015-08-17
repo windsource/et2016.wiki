@@ -5,4 +5,5 @@
  - Konto aktualisieren
  - Datum des letzten Zahlungseingangs aktualisieren
  - Finale Preise einstellen
+ - Alle Texte ins englische übersetzen
 
