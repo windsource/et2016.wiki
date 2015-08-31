@@ -6,5 +6,6 @@
  - Datum des letzten Zahlungseingangs aktualisieren
  - Finale Preise einstellen
  - Alle Texte ins englische übersetzen
- - Email versenden
  - Henk und Markus in anmeldung@eu.. mit aufnehmen
+ - Orga Page
+ - Texte aller Fehlermeldungen prüfen
