@@ -7,5 +7,7 @@
  - Finale Preise einstellen
  - Alle Texte ins englische übersetzen
  - Dopdownlisten: Einträge sortieren
- - Favicon löschen
+ - Create: Optionen
+ - Farben ändern
+ - Email versenden
 
