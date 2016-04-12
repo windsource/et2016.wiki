@@ -1,4 +1,4 @@
-Tag | Neuankömmlinge
+Tag | Neuankömmlinge (Stand 12.4.2016)
 --- | ---------------
 [Sonntag, 1. Mai 2016, Barfüßer](https://apps.europatreffen2016.eu/et2016/orga/list?keywords=anmeldung.so_barfuesser+%3D+%22True%22) | 165
 [Montag, 2. Mai 2016, Würzburg](https://apps.europatreffen2016.eu/et2016/orga/list?keywords=anmeldung.so_barfuesser+%3D+%22False%22+and+anmeldung.mo_wuerzburg+%3D+%22True%22) | 7
